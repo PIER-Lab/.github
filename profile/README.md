@@ -23,6 +23,16 @@
 <table>
 <tr>
 <td width="38%" align="center" valign="middle">
+<a href="https://pier-lab.github.io/CaveBench/"><img src="https://raw.githubusercontent.com/PIER-Lab/CaveBench/main/docs/assets/figures/teaser-1200.webp" width="100%" alt="CaveBench overview of five physical domains, internal observations, and benchmark results" /></a>
+</td>
+<td width="62%" align="center" valign="middle">
+<h3 align="center"><a href="https://github.com/PIER-Lab/CaveBench">CaveBench</a></h3>
+<p align="center">Can a model infer which external controls were applied from observations inside a physical apparatus?</p>
+<p align="center"><a href="https://github.com/PIER-Lab/CaveBench">Code</a> &nbsp; · &nbsp; <a href="https://arxiv.org/abs/2611.32251">Paper</a> &nbsp; · &nbsp; <a href="https://pier-lab.github.io/CaveBench/">Project Page</a></p>
+</td>
+</tr>
+<tr>
+<td width="38%" align="center" valign="middle">
 <a href="https://tactalent.github.io/"><img src="https://raw.githubusercontent.com/PIER-Lab/TacTalent/main/assets/readme/benchmark-performance.png" width="100%" alt="TacTalent research overview" /></a>
 </td>
 <td width="62%" align="center" valign="middle">
