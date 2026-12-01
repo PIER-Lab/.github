@@ -57,6 +57,7 @@
 </td>
 <td width="62%" align="center" valign="middle">
 <h3 align="center"><a href="https://github.com/PIER-Lab/PhysMind">PhysMind</a></h3>
+<p align="center"><picture><img src="https://raw.githubusercontent.com/PIER-Lab/.github/main/assets/aaai-2027.svg" alt="AAAI 2027" /></picture></p>
 <p align="center">From video to executable 3D worlds for training-free physical reasoning.</p>
 <p align="center"><a href="https://github.com/PIER-Lab/PhysMind">Code</a> &nbsp; · &nbsp; <a href="https://arxiv.org/abs/2608.04575">Paper</a> &nbsp; · &nbsp; <a href="https://physmind.github.io/">Project Page</a></p>
 </td>
