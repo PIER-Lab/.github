@@ -47,6 +47,7 @@
 </td>
 <td width="62%" align="center" valign="middle">
 <h3 align="center"><a href="https://github.com/PIER-Lab/SimpleTouch">SimpleTouch</a></h3>
+<p align="center"><picture><img src="https://raw.githubusercontent.com/PIER-Lab/.github/main/assets/iclr-2027.svg" alt="ICLR 2027" /></picture></p>
 <p align="center">Tactile experts for contact-rich manipulation without tactile policy pretraining.</p>
 <p align="center"><a href="https://github.com/PIER-Lab/SimpleTouch">Code</a> &nbsp; · &nbsp; <a href="https://arxiv.org/abs/2610.02784">Paper</a> &nbsp; · &nbsp; <a href="https://simpletouch-robot.github.io/">Project Page</a></p>
 </td>
